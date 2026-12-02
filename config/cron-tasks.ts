@@ -69,7 +69,7 @@ ${ process.env.ADVENT_CALENDAR_URL }
             }
         },
         options: {
-            rule: '0 5 * * *',
+            rule: '0 10 * * *',
             tz: 'Europe/Berlin',
         },
     },
